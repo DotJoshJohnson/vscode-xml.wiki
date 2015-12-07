@@ -1,0 +1,1 @@
+Thanks for using XML Tools! This wiki will eventually become a hub for all documentation surrounding use of the XML Tools extension.
