@@ -1,5 +1,24 @@
 1. Define an XQuery execution engine using the `xmlTools.xqueryExecutionEngine` setting. This setting should be the full path to a command line XQuery engine (such as AltovaXML or BaseX).
+    
+    **Example Configuration for AltovaXML 2008**
+    ```json
+    {
+        "xmlTools.xqueryExecutionEngine": "C:\\Program Files (x86)\\Altova\\AltovaXML2008\\AltovaXML.exe"
+    }
+    ```
 
 2. Define the requisite command line parameters for your tool of choice using the `xmlTools.xqueryExecutionArguments` setting. You can use `$(script)` to reference the full path to the XQuery script and `$(input)` to reference to full path to the input XML file.
+    
+    **Example Configuration for AltovaXML 2008**
+    ```json
+    {
+        "xmlTools.xqueryExecutionEngine": "C:\\Program Files (x86)\\Altova\\AltovaXML2008\\AltovaXML.exe",
+        "xmlTools.xqueryExecutionArguments": [
+            "-xquery", "$(script)",
+            "-in", "$(input)"
+            "-out", "$(input).output.xml"
+        ]
+    }
+    ```
 
-3. Open a folder in VS Code containing your XQuery script, then run the `XML Tools: Execute XQuery` command in the command palette. You will be prompted to select an XML file in your workspace to use as an input file.
+3. Open a folder in VS Code containing your XQuery script, then run the `XML Tools: Execute XQuery` command in the command palette. You will be prompted to select an XML file in your workspace to use as an input file. A message will be written to the status bar while XML Tools waits for the spawned process to end.
