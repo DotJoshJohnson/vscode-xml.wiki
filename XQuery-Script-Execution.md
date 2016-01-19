@@ -25,5 +25,5 @@
 
 > :bulb: **Pro Tip**<br />
 > The output of the execution engine is captured via the `stdout` for your operating system.<br />
-> If the process exits with any code other than `0`, any content written to `stdout` is shown as an error message.<br />
+> If the process exits with any code other than `0`, any content written to `stdout` is shown as an error message.
 > If the content from `stdout` contains a line number, the error prompt will contain a button to take you to the line in question.
