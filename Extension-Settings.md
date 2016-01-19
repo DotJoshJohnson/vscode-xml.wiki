@@ -1,7 +1,35 @@
-|Setting|Data Type|Default Value|Description|
-|:-----:|:-------:|:-----------:|-----------|
-|`xmlTools.persistXPathQuery`|`boolean`|`true`|When `true`, the last XPath query (per file if a folder is opened) will be remembered.|
-|`xmlTools.removeCommentsOnMinify`|`boolean`|`false`|When `true`, XML comments will be removed when an XML document is minified.|
-|`xmlTools.splitXmlnsOnFormat`|`boolean`|`true`|When `true`, XML namespace attributes will each be placed on new lines when an XML document is formatted.|
-|`xmlTools.xqueryExecutionEngine`|`string`|No Default|Defines the full path to the executable that should be run when XQuery scripts are executed.|
-|`xmlTools.xqueryExecutionArguments`|`string[]`|No Default|Defines the command line arguments that should be passed to the executable defined in `xmlTools.xqueryExecutionEngine`. There are two special tokens that can be used in argument strings:<br><br>`$(script)` - The full path to the XQuery script being executed.<br>`$(input)` - The full path to the XML file used as input.|
+## Extension Settings Reference
+* **`xmlTools.persistXPathQuery`:** When `true`, the extension will remember the last XPath query used for a given document. If a folder is not opened in VS Code, the last XPath used since the extension was last activated will be used.
+
+* **`xmlTools.removeCommentsOnMinify`:** When `true`, XML comments will be stripped when using the `XML Tools: Minify XML` command.
+
+* **`xmlTools.splitXmlnsOnFormat`:** When `true`, XML namespace declarations will be placed on new lines when using the `Format Code` command.
+
+* **`xmlTools.xqueryExecutionEngine`:** The full path to the executable that should be used to execute XQuery scripts. This extension is tested on Windows with the AltovaXML 2008 engine.
+
+* **`xmlTools.xqueryExecutionArguments`:** An array of strings to use as command line arguments for the XQuery execution engine. There are special variables that may be used in these strings:
+  * `$(script)`: The full path to the XQuery script being executed.
+  * `$(input)`: The full path to the input XML file.
+
+* **`xmlTools.ignoreDefaultNamespace`:** When `true`, the default XML namespace will be ignored when evaluating XPaths.
+
+## Default Extension Settings
+```json
+{
+    // -------- XML Tools Configuration --------
+
+    "xmlTools.persistXPathQuery": true,
+    "xmlTools.removeCommentsOnMinify": false,
+    "xmlTools.splitXmlnsOnFormat": true,
+    "xmlTools.xqueryExecutionEngine": "",
+    "xmlTools.xqueryExecutionArguments": [
+        "-xquery",
+        "$(script)",
+        "-in",
+        "$(input)",
+        "-out",
+        "$(input).output.xml"
+    ],
+    "xmlTools.ignoreDefaultNamespace": true
+}
+```
