@@ -1,0 +1,13 @@
+## Format Ugly XML
+After opening an XML document, use the `Format Code` [command](https://code.visualstudio.com/docs/editor/codebasics#_command-palette), use `SHIFT + ALT + F`, or right-click the document and click `Format Code`. You can also highlight a subset of XML (as long as it is a valid, well-formed XML node) and perform the same actions.
+
+> :bulb: **Pro Tip**<br />
+> By default, XML namespace attributes are each given their own line in the formatted XML.<br />
+> Don't like how that looks? Set the `xmlTools.splitXmlnsOnFormat` setting to `false` in your [user or workspace settings](https://code.visualstudio.com/docs/customization/userandworkspace) file.
+
+## Minify Formatted XML
+If you feel the urge to make your XML ugly again, use the `XML Tools: Minify XML` [command](https://code.visualstudio.com/docs/editor/codebasics#_command-palette).
+
+> :bulb: **Pro Tip**<br />
+> By default, your XML comments will remain intact when minifying XML.<br />
+> To get rid of those comments, set the `xmlTools.removeCommentsOnMinify` setting to `true` in your [user or workspace settings](https://code.visualstudio.com/docs/customization/userandworkspace) file.
