@@ -1,5 +1,9 @@
-[Extension Settings](Extension-Settings)
+### Features
+* [XML Formatting](xml-formatting)
+* [XPath Evaluation](xpath-evaluation)
+* [XQuery Linting](xquery-linting)
+* [XQuery Execution](xquery-script-execution)
+* [XQuery Code Completion](xquery-code-completion)
 
-**How-To Guides**
-* [Executing XQuery Scripts](How-To%3A-Executing-XQuery-Scripts)
-* [Using XPath Queries](How-To%3A-Evaluate-XPath-Queries)
+### Resources
+* [Settings Reference](extension-settings)
