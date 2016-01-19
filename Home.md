@@ -1,2 +1,2 @@
 # Welcome
-Thanks for using XML Tools! Please use the sidebar to locate how-tos and other guides. If you have any suggestions on how to improve this documentation, please submit an issue. Thanks!
+Thanks for using XML Tools! Please use the sidebar to browse documentation. If you have any questions or suggestions, please visit us on the [issues](https://github.com/TrueCommerce/vscode-xml/issues) tab!
