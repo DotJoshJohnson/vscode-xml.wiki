@@ -1,3 +1,6 @@
+> :hand: **Wait a Second!**<br />
+> You must have a [folder opened in Code](https://code.visualstudio.com/docs/editor/codebasics#_files-folders-projects) to use this feature.
+
 1. Define an XQuery execution engine using the `xmlTools.xqueryExecutionEngine` setting. This setting should be the full path to a command line XQuery engine (such as AltovaXML or BaseX).
     
     **Example Configuration for AltovaXML 2008**
