@@ -21,4 +21,9 @@
     }
     ```
 
-3. Open a folder in VS Code containing your XQuery script, then run the `XML Tools: Execute XQuery` command in the command palette. You will be prompted to select an XML file in your workspace to use as an input file. A message will be written to the status bar while XML Tools waits for the spawned process to end.
+3. Open a folder in Code containing your XQuery script, then run the `XML Tools: Execute XQuery` [command](https://code.visualstudio.com/docs/editor/codebasics#_command-palette). You will be prompted to select an XML file in your workspace to use as an input file. A message will be written to the status bar while XML Tools waits for the spawned process to end.
+
+> :bulb: **Pro Tip**<br />
+> The output of the execution engine is captured via the `stdout` for your operating system.<br />
+> If the process exits with any code other than `0`, any content written to `stdout` is shown as an error message.<br />
+> If the content from `stdout` contains a line number, the error prompt will contain a button to take you to the line in question.
