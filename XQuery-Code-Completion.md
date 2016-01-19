@@ -1,0 +1,1 @@
+When you type the colon (`:`) character or dollar (`$`), XML Tools will suggest function and variable names, respectively, based on the content of the script you are editing.
