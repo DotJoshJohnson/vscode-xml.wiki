@@ -10,7 +10,7 @@
     }
     ```
 
-2. Define the requisite command line parameters for your tool of choice using the `xmlTools.xqueryExecutionArguments` setting. You can use `$(script)` to reference the full path to the XQuery script and `$(input)` to reference to full path to the input XML file.
+2. Define the requisite command line parameters for your tool of choice using the `xmlTools.xqueryExecutionArguments` setting. You can use `$(script)` to reference the full path to the XQuery script, `$(input)` to reference to full path to the input XML file, and `$(project)` to reference the full path to the currently-opened workspace/project folder.
     
     **Example Configuration for AltovaXML 2008**
     ```json
