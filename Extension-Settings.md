@@ -10,6 +10,7 @@
 * **`xmlTools.xqueryExecutionArguments`:** An array of strings to use as command line arguments for the XQuery execution engine. There are special variables that may be used in these strings:
   * `$(script)`: The full path to the XQuery script being executed.
   * `$(input)`: The full path to the input XML file.
+  * `$(project)`: The full path to the current workspace/project folder.
 
 * **`xmlTools.ignoreDefaultNamespace`:** When `true`, the default XML namespace will be ignored when evaluating XPaths.
 
