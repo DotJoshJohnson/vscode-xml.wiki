@@ -1,7 +1,7 @@
 > :warning: **Warning**<br />
 > This document references a feature that has not yet been released into production. You can expect to see this feature in version `1.5.x` of XML Tools.
 
-To view an XML document in a hierarchical tree view, execute the `XML Tools: View XML Tree` [command](http://code.visualstudio.com/docs/editor/codebasics#_command-palette) with any XML document open in the editor. A new editor pane will open with the tree view.
+To view an XML document in a hierarchical tree view, execute the `XML Tools: View XML Tree` <a href="http://code.visualstudio.com/docs/editor/codebasics#_command-palette" target="_blank">command</a> with any XML document open in the editor. A new editor pane will open with the tree view.
 
 `// TODO: add icon reference`
 
