@@ -1,1 +1,1 @@
-Copyright &copy; 2016 - TrueCommerce, Inc.
+Copyright &copy; 2016 - Josh Johnson
