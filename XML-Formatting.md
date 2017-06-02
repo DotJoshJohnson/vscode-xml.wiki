@@ -1,6 +1,8 @@
 ## Format Ugly XML
 After opening an XML document, use the `Format Code` [command](https://code.visualstudio.com/docs/editor/codebasics#_command-palette), use `SHIFT + ALT + F`, or right-click the document and click `Format Code`. You can also highlight a subset of XML (as long as it is a valid, well-formed XML node) and perform the same actions.
 
+**v1.8.0+**: You can format any document or selection as XML by using the `Format as XML` [command](https://code.visualstudio.com/docs/editor/codebasics#_command-palette).
+
 > :bulb: **Pro Tip**<br />
 > By default, XML namespace attributes are each given their own line in the formatted XML.<br />
 > Don't like how that looks? Set the `xmlTools.splitXmlnsOnFormat` setting to `false` in your [user or workspace settings](https://code.visualstudio.com/docs/customization/userandworkspace) file.
