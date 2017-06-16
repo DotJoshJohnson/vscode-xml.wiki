@@ -1,3 +1,9 @@
+###### v1.9.0+
+The XML Tree View is baked right into the file explorer sidebar. No need to run a command, just start exploring!
+
+***
+
+###### v1.8.0 and Below:
 To view an XML document in a hierarchical tree view, execute the `XML Tools: View XML Tree` <a href="http://code.visualstudio.com/docs/editor/codebasics#_command-palette" target="_blank">command</a> with any XML document open in the editor. A new editor pane will open with the tree view. Icons are used in the tree view to denote the type of data being displayed:
 
 * ![](https://raw.githubusercontent.com/TrueCommerce/vscode-xml/master/.github/wiki-resources/xml-tag.png) - XML Element
