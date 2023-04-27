@@ -1,1 +1,1 @@
-Copyright &copy; 2016 - Josh Johnson1
+Copyright &copy; 2016 - Josh Johnson
